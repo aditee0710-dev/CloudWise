@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+    background-color: #fbf8f3;
+    color: #0f2744;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: #fbf8f3;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(13, 148, 136, 0.045), transparent 36%),
+      radial-gradient(circle at 88% 12%, rgba(15, 39, 68, 0.04), transparent 32%);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .cw-card {
+    @apply bg-white rounded-2xl border border-ivory-300/90 shadow-card transition-shadow duration-200;
+  }
+
+  .cw-card-hover {
+    @apply cw-card hover:shadow-cardHover;
+  }
+
+  .cw-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-navy-900 px-4 py-2.5 text-sm font-semibold text-ivory-50 shadow-sm transition hover:bg-navy-800 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .cw-btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-tealaccent-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-tealaccent-700 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .cw-btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-ivory-400 bg-white px-4 py-2.5 text-sm font-semibold text-navy-900 transition hover:bg-ivory-200/70 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .cw-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-3 py-2 text-sm font-medium text-navy-700 transition hover:bg-ivory-200 hover:text-navy-900;
+  }
+
+  .cw-input {
+    @apply w-full rounded-xl border border-ivory-400 bg-ivory-50/70 px-3.5 py-2.5 text-sm text-navy-900 placeholder:text-navy-600/50 outline-none transition focus:border-tealaccent-600 focus:bg-white focus:ring-2 focus:ring-tealaccent-500/20;
+  }
+
+  .cw-label {
+    @apply block text-xs font-semibold uppercase tracking-wide text-navy-700/80 mb-1.5;
+  }
+}
+
+/* Subtle custom scrollbars for horizontal tables & sidebar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d3c9b7;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b5a892;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in {
+  animation: fadeSlideIn 0.25s ease-out both;
+}
