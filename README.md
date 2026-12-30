@@ -103,7 +103,7 @@ For a realistic **800-user College ERP workload** (sample template in `backend/c
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/<your-username>/CloudWise.git
+git clone https://github.com/aditee0710-dev/CloudWise.git
 cd CloudWise
 
 # 2. Install backend & frontend dependencies
