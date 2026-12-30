@@ -186,10 +186,10 @@ npm --prefix frontend run dev
 
 ## 7. Important Links
 
-- **GitHub Repository:** `https://github.com/<your-username>/CloudWise` *(update after pushing)*
-- **Live Frontend (Vercel):** `https://<your-project>.vercel.app` *(update after deploy)*
-- **Live Backend API (Render):** `https://<your-service>.onrender.com` *(update after deploy)*
-- **Health Check Endpoint:** `https://<your-service>.onrender.com/health`
+- **GitHub Repository:** (https://github.com/aditee0710-dev/CloudWise)
+- **Live Frontend (Vercel):**https://cloud-wise-drab.vercel.app
+- **Live Backend API (Render):** https://cloudwise-backend-1r3z.onrender.com
+- **Health Check Endpoint:** https://cloudwise-backend-1r3z.onrender.com/health
 
 ---
 
